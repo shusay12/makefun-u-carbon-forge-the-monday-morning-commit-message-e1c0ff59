@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+entry.txt
+run1/
+run2/
+.output/
